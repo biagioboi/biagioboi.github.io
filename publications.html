@@ -41,6 +41,7 @@
             <li><a href="index.html">Homepage</a></li>
             <li><a href="research.html">Research</a></li>
             <li class="active"><a href="publications.html">Publications</a></li>
+            <li><a href="teaching.html">Teaching</a></li>
         </ul>
         <ul class="icons">
             <li><a href="https://twitter.com/biagioboi" class="icon brands alt fa-twitter"><span
@@ -57,16 +58,11 @@
     <!-- Main -->
     <div id="main">
 
-        <!-- ===== Research News Banner (no-close, animated) ===== -->
-        <div id="bb-news" class="bb-news" role="region" aria-label="Research news">
-            <div class="bb-news__inner">
-                <strong class="bb-news__label">News</strong>
-                <a class="bb-news__item" id="bb-news-link" href="#" target="_blank" rel="noopener">
-                    <span class="bb-news__date" id="bb-news-date"></span>
-                    <span class="bb-news__text" id="bb-news-text"></span>
-                </a>
-            </div>
-        </div>
+        <section id="bb-news" class="bb-news" aria-label="News" hidden>
+            <strong class="bb-news__label">News</strong>
+            <button type="button" class="bb-news__toggle" aria-expanded="false" aria-controls="news-list">All news</button>
+            <ul id="news-list"></ul>
+        </section>
         <!-- Post -->
         <div class="row gtr-uniform">
             <div class="col-6 col-12-xsmall">
@@ -75,15 +71,18 @@
                     <option value="all">ALL</option>
                     <option value="conference">CONFERENCE</option>
                     <option value="journal">JOURNAL</option>
+                    <option value="chapter">BOOK CHAPTER</option>
+                    <option value="thesis">PHD THESIS</option>
                 </select>
             </div>
             <div class="col-6 col-12-xsmall">
-                <label for="category-paper">Tag</label>
+                <label for="tag-paper">Tag</label>
                 <select id="tag-paper">
                     <option value="all">ALL</option>
                     <option value="automotive">AUTOMOTIVE</option>
                     <option value="blockchain">BLOCKCHAIN</option>
-                    <option value="security">HW SECURITY</option>
+                    <option value="security">SECURITY</option>
+                    <option value="space">SPACE</option>
                     <option value="iot">INTERNET OF THINGS</option>
                     <option value="identity">IDENTITY</option>
                     <option value="swipt">SWIPT</option>
@@ -93,6 +92,148 @@
             </div>
         </div>
         <section class="post" style="border-top: 0;">
+            <article class="post featured" category="journal" tags="identity,security" post-id="J8">
+                <header class="major">
+                    <span class="date">October 2026</span>
+                    <h3><a href="https://doi.org/10.1016/j.sysarc.2026.103934">[J8]
+                        Post-quantum Self-Sovereign Identity: Implementing ZK-STARKs for secure attribute-based
+                        authentication in edge devices</a></h3>
+                    <h6>Journal of Systems Architecture, vol. 179, article 103934</h6>
+                    <p class="abstract_paper">
+                        How much work does it take for an edge device to prove a claim about a user without
+                        revealing the underlying data? We measured the cost of upgrading and presenting credentials
+                        and generating and verifying ZK-STARK proofs. In our highest-security test for a single
+                        attribute, the edge device took about two seconds to generate a proof and just seven
+                        milliseconds to verify it.
+                    </p>
+                </header>
+                <ul class="actions special">
+                    <li><a href="https://doi.org/10.1016/j.sysarc.2026.103934" class="button large">View Publication</a></li>
+                </ul>
+            </article>
+
+            <article class="post featured" category="conference" tags="swipt,iot" post-id="C27">
+                <header class="major">
+                    <span class="date">July 1–3, 2026</span>
+                    <h3><a href="https://doi.org/10.1109/MAIN71116.2026.11622344">[C27]
+                        Optimal Beam Partitioning and Scheduling for SWIPT Networks</a></h3>
+                    <h6>Mediterranean Artificial Intelligence and Networking Conference (MAIN 2026)</h6>
+                    <p class="abstract_paper">
+                        A narrow beam concentrates power on a few devices, while a wider beam lets more devices
+                        harvest energy. We study how to group users into beams and schedule charging and
+                        transmission for IoT devices that must harvest energy before they can send data.
+                    </p>
+                </header>
+                <ul class="actions special">
+                    <li><a href="https://doi.org/10.1109/MAIN71116.2026.11622344" class="button large">View Publication</a></li>
+                </ul>
+            </article>
+
+            <article class="post featured" category="conference" tags="space,identity,iot" post-id="C26" id="metroaerospace-2026">
+                <header class="major">
+                    <span class="date">July 1–3, 2026</span>
+                    <h3><a href="https://doi.org/10.1109/MetroAeroSpace69299.2026.11646641">[C26]
+                        SPODS: SOLID-Pod Architecture for Secure Astronaut Health Data Management in Long-Duration
+                        Missions and Its Role in the Space Health Data Ecosystem</a></h3>
+                    <h6>13th IEEE International Workshop on Metrology for AeroSpace (MetroAeroSpace 2026)</h6>
+                    <p class="abstract_paper">
+                        SPODS gives each astronaut a personal Solid Pod for health records, wearable sensor
+                        readings and mission notes. We describe how an onboard gateway could keep records in sync
+                        during gaps in connectivity and let medical teams and researchers access only the data they
+                        are authorized to use.
+                    </p>
+                </header>
+                <ul class="actions special">
+                    <li><a href="https://doi.org/10.1109/MetroAeroSpace69299.2026.11646641" class="button large">View Publication</a></li>
+                </ul>
+            </article>
+
+            <article class="post featured" category="conference" tags="space" post-id="C25">
+                <header class="major">
+                    <span class="date">July 1–3, 2026</span>
+                    <h3><a href="https://doi.org/10.1109/MetroAeroSpace69299.2026.11646705">[C25]
+                        Ethical-Legal Assessment in the Adoption Process of New Defence Technologies in Space</a></h3>
+                    <h6>13th IEEE International Workshop on Metrology for AeroSpace (MetroAeroSpace 2026)</h6>
+                    <p class="abstract_paper">
+                        We present a framework for documenting legal and ethical reviews as a technology evolves.
+                        It distinguishes binding legal requirements from judgments about safety and accountability,
+                        and records the evidence behind each decision.
+                    </p>
+                </header>
+                <ul class="actions special">
+                    <li><a href="https://doi.org/10.1109/MetroAeroSpace69299.2026.11646705" class="button large">View Publication</a></li>
+                </ul>
+            </article>
+
+            <article class="post featured" category="conference" tags="iot,security" post-id="C24">
+                <header class="major">
+                    <span class="date">May 27–29, 2026</span>
+                    <h3><a href="https://doi.org/10.1109/ISORC70347.2026.11605806">[C24]
+                        Cross-MAC IDS for Denial-of-Sleep Detection in Wireless Sensor Networks</a></h3>
+                    <h6>29th International Symposium on Real-Time Distributed Computing (ISORC 2026)</h6>
+                    <p class="abstract_paper">
+                        Wireless sensors conserve battery power by spending part of their time asleep. We study how
+                        to detect attacks that keep sensors awake across networks that use different medium access
+                        control protocols.
+                    </p>
+                </header>
+                <ul class="actions special">
+                    <li><a href="https://doi.org/10.1109/ISORC70347.2026.11605806" class="button large">View Publication</a></li>
+                </ul>
+            </article>
+
+            <article class="post featured" category="thesis" tags="swipt,iot" post-id="T1">
+                <header class="major">
+                    <span class="date">February 23, 2026</span>
+                    <h3><a href="https://doi.org/10.14273/unisa/dottorato/11386_4935161">[T1]
+                        Analysis and Optimization of Next-Generation SWIPT-Enabled Heterogeneous IoT Networks</a></h3>
+                    <h6>PhD thesis in Computer Science, University of Salerno</h6>
+                    <p class="abstract_paper">
+                        My doctoral research explores how networks can deliver data and power over the same
+                        wireless signals. I study how to balance the communication needs of mobile users with the
+                        energy needs of IoT devices.
+                    </p>
+                </header>
+                <ul class="actions special">
+                    <li><a href="assets/pdf/phd_thesis.pdf" class="button large">Read Thesis</a></li>
+                </ul>
+            </article>
+
+            <article class="post featured" category="conference" tags="swipt,iot" post-id="C23">
+                <header class="major">
+                    <span class="date">November 18, 2025</span>
+                    <h3><a href="https://doi.org/10.1109/SmartIoT66867.2025.00014">[C23]
+                        Energy-Aware Load Shifting in SWIPT-Enabled IoT Networks</a></h3>
+                    <h6>9th IEEE International Conference on Smart Internet of Things (SmartIoT 2025), pp. 35–42</h6>
+                    <p class="abstract_paper">
+                        In a SWIPT network, moving traffic to another time of day changes how much energy nearby
+                        devices can harvest. We model when an operator can shift delay-tolerant traffic to reduce
+                        energy use while keeping devices connected and sufficiently charged.
+                    </p>
+                </header>
+                <ul class="actions special">
+                    <li><a href="assets/pdf/smart_iot_25.pdf" class="button large">Full Paper</a></li>
+                </ul>
+            </article>
+
+            <article class="post featured" category="conference" tags="blockchain,vulnerability,llm" post-id="C22">
+                <header class="major">
+                    <span class="date">October 14–17, 2025</span>
+                    <h3><a href="https://doi.org/10.1109/BCCA66705.2025.11229457">[C22]
+                        Prompt Engineering vs. Fine-Tuning for LLM-Based Vulnerability Detection in Solana and
+                        Algorand Smart Contracts</a></h3>
+                    <h6>7th International Conference on Blockchain Computing and Applications (BCCA 2025)</h6>
+                    <p class="abstract_paper">
+                        We compare prompting, fine-tuning and a combination of the two on annotated examples of
+                        Solana and Algorand smart contracts. The results show how the choice of programming
+                        language affects the reliability of model predictions.
+                    </p>
+                </header>
+                <ul class="actions special">
+                    <li><a href="assets/pdf/IEEE_BCCA_2025.pdf" class="button large">Full Paper</a></li>
+                </ul>
+            </article>
+
             <article class="post featured" category="conference" tags="iot,security" post-id="C19">
                 <header class="major">
                     <span class="date">June 23 - 26, 2025</span>
@@ -246,7 +387,7 @@
                     </li>
                 </ul>
             </article>
-            <article class="post featured" category="" tags="swipt, iot" post-id="J6">
+            <article class="post featured" category="journal" tags="swipt,iot" post-id="J6">
                 <header class="major">
                     <span class="date">March 15, 2025</span>
                     <h3><a href="https://doi.org/10.1109/TGCN.2025.3552557">[J6] Green Operations of SWIPT Networks: The
@@ -309,7 +450,42 @@
                     </li>
                 </ul>
             </article>
-            <section class="post" style="border-top: 0;">
+            <article class="post featured" category="journal" tags="automotive,security" post-id="J7">
+                <header class="major">
+                    <span class="date">January 29, 2025</span>
+                    <h3><a href="https://doi.org/10.3390/app15031400">[J7]
+                        Threat Analysis and Risk Assessment (TARA) Analysis of an Autonomous Emergency Braking
+                        (AEB) System</a></h3>
+                    <h6>Applied Sciences, vol. 15, no. 3, article 1400</h6>
+                    <p class="abstract_paper">
+                        We examine how the components of an emergency braking system communicate and where
+                        cybersecurity risks arise. The study applies the ISO/SAE 21434 risk assessment process to
+                        connect those risks to recommendations for vehicle designers.
+                    </p>
+                </header>
+                <ul class="actions special">
+                    <li><a href="https://doi.org/10.3390/app15031400" class="button large">View Publication</a></li>
+                </ul>
+            </article>
+
+            <article class="post featured" category="chapter" tags="blockchain,iot" post-id="B1">
+                <header class="major">
+                    <span class="date">January 23, 2025</span>
+                    <h3><a href="https://doi.org/10.1007/978-3-031-70775-9_8">[B1]
+                        The Role of Blockchain in AI-Driven Medical Cyber-Physical Systems</a></h3>
+                    <h6>Artificial Intelligence Techniques for Analysing Sensitive Data in Medical Cyber-Physical Systems,
+                        Springer, pp. 127–142</h6>
+                    <p class="abstract_paper">
+                        This chapter examines the role of blockchain in medical systems that combine connected
+                        devices with artificial intelligence. It considers how these systems can manage sensitive
+                        health data as it moves between devices and applications.
+                    </p>
+                </header>
+                <ul class="actions special">
+                    <li><a href="https://doi.org/10.1007/978-3-031-70775-9_8" class="button large">View Publication</a></li>
+                </ul>
+            </article>
+
                 <article class="post featured" category="conference" tags="blockchain" post-id="C13">
                     <header class="major">
                         <span class="date">November 26 - 29, 2024</span>
@@ -344,7 +520,6 @@
                         </li>
                     </ul>
                 </article>
-                <section class="post" style="border-top: 0;">
                     <article class="post featured" category="conference" tags="swipt" post-id="C12">
                         <header class="major">
                             <span class="date">October 21, 2024</span>
@@ -540,6 +715,23 @@
                             </li>
                         </ul>
                     </article>
+                    <article class="post featured" category="conference" tags="blockchain,security,iot" post-id="C21">
+                        <header class="major">
+                            <span class="date">July 1–4, 2024</span>
+                            <h3><a href="https://doi.org/10.1007/978-3-031-65318-6_10">[C21]
+                                Preventing Data Tampering in Smart Grids: A Blockchain-Based Digital Twin Framework</a></h3>
+                            <h6>Computational Science and Its Applications – ICCSA 2024 Workshops, pp. 144–156</h6>
+                            <p class="abstract_paper">
+                                A digital twin of a smart grid depends on the integrity of the readings it
+                                receives. We explore how blockchain can help protect the data exchanged between the
+                                grid and its digital representation.
+                            </p>
+                        </header>
+                        <ul class="actions special">
+                            <li><a href="https://doi.org/10.1007/978-3-031-65318-6_10" class="button large">View Publication</a></li>
+                        </ul>
+                    </article>
+
                     <article class="post featured" category="conference" tags="automotive, blockchain, identity"
                              post-id="C11">
                         <header class="major">
@@ -751,6 +943,23 @@
                             </li>
                         </ul>
                     </article>
+                    <article class="post featured" category="conference" tags="iot,identity,security" post-id="C20">
+                        <header class="major">
+                            <span class="date">April 8–12, 2024</span>
+                            <h3><a href="https://ceur-ws.org/Vol-3731/paper36.pdf">[C20]
+                                Securing the Internet of Medical Things using PUF-based SSI Authentication</a></h3>
+                            <h6>8th Italian Conference on Cyber Security (ITASEC 2024), CEUR Workshop Proceedings, vol. 3731</h6>
+                            <p class="abstract_paper">
+                                We combine self-sovereign identity with a hardware fingerprint derived from a
+                                device’s SRAM. Our implementation measures how long authentication takes on medical
+                                IoT devices with limited computing resources.
+                            </p>
+                        </header>
+                        <ul class="actions special">
+                            <li><a href="https://ceur-ws.org/Vol-3731/paper36.pdf" class="button large">Full Paper</a></li>
+                        </ul>
+                    </article>
+
                     <article class="post featured" category="conference" tags="blockchain, iot, identity" post-id="C6">
                         <header class="major">
                             <span class="date">March 20-22, 2024</span>
@@ -1132,7 +1341,7 @@
                                 Paper</a></li>
                         </ul>
                     </article>
-                </section>
+        </section>
     </div>
 
     <!-- Footer -->
@@ -1200,41 +1409,23 @@
 <script src="assets/js/browser.min.js"></script>
 <script src="assets/js/breakpoints.min.js"></script>
 <script src="assets/js/util.js"></script>
+<script src="assets/js/news.js"></script>
 <script src="assets/js/main.js"></script>
 
 <script>
     /* Paper filter */
-    $('#category-paper').change(filter_by_cat);
-    $('#tag-paper').change(filter_by_tags);
-    document.papers = []
-
-    $(window).on('load', function () {
-        $("article").each(function () {
-            document.papers.push({
-                id: $(this).attr("post-id"),
-                category: $(this).attr("category"),
-                tags: $(this).attr("tags").split(",")
-            })
-        })
-    })
-
-    function filter_by_cat() {
-        let selected = $("#category-paper").find(":selected").val().toLowerCase()
-        if (selected === "all") $("article").fadeIn()
-        else {
-            $("article[category!='" + selected + "']").fadeOut()
-            $("article[category='" + selected + "']").fadeIn()
-        }
+    function filterPapers() {
+        const category = $('#category-paper').val();
+        const tag = $('#tag-paper').val();
+        $('article[post-id]').each(function () {
+            const tags = this.getAttribute('tags').split(',').map(value => value.trim());
+            $(this).toggle((category === 'all' || this.getAttribute('category') === category)
+                && (tag === 'all' || tags.includes(tag)));
+        });
     }
 
-    function filter_by_tags() {
-        let selected = $("#tag-paper").find(":selected").val().toLowerCase()
-        let filtered = document.papers.filter(e => e.tags.includes(selected))
-        $("article").css("display", "none")
-        filtered.forEach((e) => {
-            $("article[post-id='" + e.id + "']").fadeIn()
-        })
-    }
+    $('#category-paper, #tag-paper').on('change', filterPapers);
+    $(window).on('pageshow', filterPapers);
 </script>
 
 </body>

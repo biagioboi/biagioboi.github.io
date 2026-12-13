@@ -77,6 +77,7 @@
             <li class="active"><a href="index.html">Homepage</a></li>
             <li><a href="research.html">Research</a></li>
             <li><a href="publications.html">Publications</a></li>
+            <li><a href="teaching.html">Teaching</a></li>
         </ul>
         <ul class="icons">
             <li><a href="https://twitter.com/biagioboi" class="icon brands alt fa-twitter"><span
@@ -93,33 +94,37 @@
     <!-- Main -->
     <div id="main">
 
-        <!-- ===== Research News Banner (no-close, animated) ===== -->
-        <div id="bb-news" class="bb-news" role="region" aria-label="Research news">
-            <div class="bb-news__inner">
-                <strong class="bb-news__label">News</strong>
-                <a class="bb-news__item" id="bb-news-link" href="#" target="_blank" rel="noopener">
-                    <span class="bb-news__date" id="bb-news-date"></span>
-                    <span class="bb-news__text" id="bb-news-text"></span>
-                </a>
-            </div>
-        </div>
+        <section id="bb-news" class="bb-news" aria-label="News" hidden>
+            <strong class="bb-news__label">News</strong>
+            <button type="button" class="bb-news__toggle" aria-expanded="false" aria-controls="news-list">All news</button>
+            <ul id="news-list"></ul>
+        </section>
 
 
         <article>
             <div class="academic-figure">
                 <span class="image"><img src="images/DSC09335.jpg" alt="Biagio Boi presenting research"/></span>
                 <div class="figure-caption">
-                    <strong>Figure 1.</strong> Me at my graduation day.
+                    <strong>Figure 1.</strong> On graduation day.
                 </div>
             </div>
 
             <h3>Bio</h3>
-            Currently, I'm a PhD Student in Computer Science at the University of Salerno (<a href="https://unisa.it">UNISA</a>).
-            I received Master Degree in Computer Science, curricula Internet of Things (IoT) under the supervision of my
-            advisor Prof. Christian Esposito discussing a thesis on Optimization of energy harvesting and data
-            transmission in 5G cellular networks. This interesting topic is only one side of my research interests,
-            which include
-            networking, security and IoT.
+            <p>
+                Since April 15, 2026, I’ve been a postdoctoral researcher at
+                <a href="https://habes.cs.unisa.it/team/">HABES Lab</a> at the University of Salerno.
+                My research focuses on energy efficiency and security in the Internet of Things (IoT).
+                I study how devices with limited power can verify digital credentials while protecting
+                users’ privacy. I also investigate how reliably language models can identify security
+                flaws in smart contracts.
+            </p>
+            <p>
+                I earned my PhD in Computer Science at the University of Salerno in February 2026.
+                My <a href="assets/pdf/phd_thesis.pdf">doctoral thesis</a> explores how wireless networks
+                can use the same radio signals to transmit data and power IoT devices. This work grew out
+                of my master’s degree in Computer Science, where I specialized in IoT and studied energy
+                harvesting and data transmission in 5G networks under the supervision of Prof. Christian Esposito.
+            </p>
         </article>
 
         <!-- Ongoing Research -->
@@ -273,6 +278,7 @@
 <script src="assets/js/browser.min.js"></script>
 <script src="assets/js/breakpoints.min.js"></script>
 <script src="assets/js/util.js"></script>
+<script src="assets/js/news.js"></script>
 <script src="assets/js/main.js"></script>
 
 </body>

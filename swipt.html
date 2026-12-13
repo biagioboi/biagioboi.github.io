@@ -59,8 +59,8 @@
 
     <!-- Intro -->
     <div id="intro">
-        <span class="logo">Biagio Boi</span>
-        <p style="margin: 0">PhD Student, University of Salerno</p>
+        <span class="logo">Biagio Boi, PhD</span>
+        <p style="margin: 0">University of Salerno</p>
         <a href="https://orcid.org/0000-0003-3044-5345"><span style="top: 0"><img src="images/orcid.png" alt="orcid"
                                                                                   style="width: 14px;"/> (0000-0003-3044-5345)</span></a>
         <p style="margin-top: 20px; margin-bottom: 0; font-size: 12px;">"Dashwood: Sense and Sensibility"</p>
@@ -77,6 +77,7 @@
             <li><a href="index.html">Homepage</a></li>
             <li><a href="research.html">Research</a></li>
             <li><a href="publications.html">Publications</a></li>
+            <li><a href="teaching.html">Teaching</a></li>
         </ul>
         <ul class="icons">
             <li><a href="https://twitter.com/biagioboi" class="icon brands alt fa-twitter"><span
@@ -87,6 +88,12 @@
     </nav>
 
     <div id="main">
+
+        <section id="bb-news" class="bb-news" aria-label="News" hidden>
+            <strong class="bb-news__label">News</strong>
+            <button type="button" class="bb-news__toggle" aria-expanded="false" aria-controls="news-list">All news</button>
+            <ul id="news-list"></ul>
+        </section>
         <article>
             <header class="major">
                 <h2>SWIPT &amp; Energy Harvesting</h2>
@@ -150,27 +157,37 @@
 
             <section>
                 <h3>Related Publications</h3>
-                <p>
-                    Here it is all the relevant publications for this topic:
                 <ul>
                     <li>
-                        <a href="https://ieeexplore.ieee.org/abstract/document/10930918">Rizzo, G., Marsan, M. A.,
-                            Esposito, C., & Boi, B. (2025). Green operations of swipt networks:
-                            The role of end-user devices. IEEE Transactions on Green Communications and Networking.</a>
+                        Boi, B., Esposito, C., &amp; de Veciana, G. (2026).
+                        <a href="https://doi.org/10.1109/MAIN71116.2026.11622344">Optimal Beam Partitioning and
+                            Scheduling for SWIPT Networks</a>. Mediterranean Artificial Intelligence and Networking
+                        Conference (MAIN).
                     </li>
                     <li>
-                        <a href="https://ieeexplore.ieee.org/abstract/document/10778375">Rizzo, G., Boi, B., Marsan,
-                            M. A. ,& Esposito, C. (2024, October). A Stochastic Geometry approach to performance modeling of SWIPT
-                            vehicular networks. In 2024 22nd International Symposium on Modeling and Optimization in
-                            Mobile, Ad Hoc, and Wireless Networks (WiOpt) (pp. 76-83). IEEE.</a>
+                        Boi, B. (2026).
+                        <a href="assets/pdf/phd_thesis.pdf">Analysis and Optimization of Next-Generation
+                            SWIPT-Enabled Heterogeneous IoT Networks</a>. PhD thesis, University of Salerno.
                     </li>
                     <li>
-                        <a href="https://www.tkn.tu-berlin.de/bib/boi2025energy-aware/boi2025energy-aware.pdf">Boi, B., Finarelli, L.,
-                            Dressler, F., Esposito, C., & Rizzo, G. (2025, to be presented) Energy-Aware Load Shifting
-                            in SWIPT-Enabled IoT Networks.</a>
+                        Boi, B., Finarelli, L., Dressler, F., Esposito, C., &amp; Rizzo, G. (2025).
+                        <a href="https://doi.org/10.1109/SmartIoT66867.2025.00014">Energy-Aware Load Shifting
+                            in SWIPT-Enabled IoT Networks</a>. IEEE International Conference on Smart Internet
+                        of Things (SmartIoT), 35–42. <a href="assets/pdf/smart_iot_25.pdf">PDF</a>
+                    </li>
+                    <li>
+                        Rizzo, G., Ajmone Marsan, M., Esposito, C., &amp; Boi, B. (2025).
+                        <a href="https://doi.org/10.1109/TGCN.2025.3552557">Green Operations of SWIPT Networks:
+                            The Role of End-User Devices</a>. IEEE Transactions on Green Communications and
+                        Networking, 9(4), 1866–1879.
+                    </li>
+                    <li>
+                        Rizzo, G., Boi, B., &amp; Ajmone Marsan, M. (2024).
+                        <a href="https://ieeexplore.ieee.org/abstract/document/10778375">A Stochastic Geometry
+                            Approach to Performance Modeling of SWIPT Vehicular Networks</a>. International Symposium
+                        on Modeling and Optimization in Mobile, Ad Hoc, and Wireless Networks (WiOpt), 76–83.
                     </li>
                 </ul>
-                </p>
             </section>
         </article>
     </div>
@@ -241,6 +258,7 @@
 <script src="assets/js/browser.min.js"></script>
 <script src="assets/js/breakpoints.min.js"></script>
 <script src="assets/js/util.js"></script>
+<script src="assets/js/news.js"></script>
 <script src="assets/js/main.js"></script>
 
 </body>

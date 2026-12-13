@@ -4930,98 +4930,177 @@ article h3 {
     margin-top: 20px;
 }
 
-:root {
-    --bb-bg: #ffffff;
-    --bb-text: #111111;
-    --bb-muted: #555555;
-    --bb-border: #e6e6e6;
-    --bb-shadow: rgba(0, 0, 0, 0.06);
+/* News */
+#main > .bb-news[hidden] {
+    display: none;
 }
 
-.bb-news {
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    width: 100%;
-    background: var(--bb-bg);
-    color: var(--bb-text);
-    border-bottom: 1px solid var(--bb-border);
-    box-shadow: 0 4px 12px var(--bb-shadow);
-    font: 500 15px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-}
-
-.bb-news__inner {
-    max-width: 980px;
-    margin: 0 auto;
-    padding: 10px 16px;
+#main > .bb-news {
     display: grid;
-    grid-template-columns: auto 1fr;
-    gap: 12px;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-areas: "label items toggle";
     align-items: center;
+    gap: 0.6rem 1.5rem;
+    padding: 1rem 2rem;
+    font: 400 0.95rem/1.5 system-ui, sans-serif;
+    background: #f5f8fa;
 }
 
 .bb-news__label {
-    font-size: 12px;
-    letter-spacing: .08em;
+    grid-area: label;
+    font: 900 0.85rem "Source Sans Pro", sans-serif;
     text-transform: uppercase;
-    color: var(--bb-muted);
+    letter-spacing: 0.08em;
 }
 
-.bb-news__item {
-    display: inline-flex;
-    gap: 10px;
+.bb-news__toggle {
+    grid-area: toggle;
+    justify-self: end;
+    padding: 0 0.9rem;
+    height: 2.5rem;
+    line-height: 2.5rem;
+}
+
+#news-list {
+    grid-area: items;
+    display: grid;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Stack headlines in the same cell to reserve space for the longest one. */
+#news-list li {
+    grid-area: 1 / 1;
+    display: grid;
+    grid-template-columns: 6rem minmax(0, 1fr);
+    gap: 0.15rem 1rem;
     align-items: baseline;
-    min-width: 0;
-    color: inherit;
-    text-decoration: none;
-    border-bottom: 1px dotted var(--bb-border);
+    align-self: center;
+    padding: 0;
+    visibility: hidden;
 }
 
-.bb-news__item:hover {
-    text-decoration: underline;
+#news-list li.current, .expanded #news-list li {
+    visibility: visible;
 }
 
-.bb-news__text, .bb-news__date {
+#news-list time {
+    color: #485e6b;
+    font-size: 0.85rem;
+    font-variant-numeric: tabular-nums;
     white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
 }
 
-.bb-news__date {
-    color: var(--bb-muted);
-    font-weight: 450;
+#news-list a, #news-list span {
+    font-size: inherit;
+    overflow-wrap: anywhere;
+    justify-self: start;
 }
 
-/* Animazione: fade + slide su cambio news */
-.bb-anim {
-    opacity: 1;
-    transform: translateY(0);
-    transition: opacity .35s ease, transform .35s ease;
+#main > .bb-news.expanded {
+    grid-template-columns: 1fr auto;
+    grid-template-areas: "label toggle" "items items";
 }
 
-.bb-anim.is-out {
-    opacity: 0;
-    transform: translateY(4px);
+.expanded #news-list li {
+    grid-area: auto;
+    border-top: 1px solid #d8e1e6;
+    padding: 0.7rem 0;
 }
 
-@media (prefers-reduced-motion: reduce) {
-    .bb-anim, .bb-anim.is-out {
-        transition: none;
-        transform: none;
-        opacity: 1;
+@media (max-width: 736px) {
+    #main > .bb-news {
+        grid-template-columns: 1fr auto;
+        grid-template-areas: "label toggle" "items items";
+        padding: 1rem 1.25rem;
+    }
+
+    #news-list li {
+        grid-template-columns: minmax(0, 1fr);
     }
 }
 
-@media (max-width: 520px) {
-    .bb-news__label {
-        display: none;
-    }
+.teaching h1 {
+    font-size: clamp(1.7rem, 4vw, 2.7rem);
+    line-height: 1.2;
+    letter-spacing: 0.045em;
+    margin-bottom: 1rem;
+    overflow-wrap: anywhere;
+}
 
-    .bb-news__date {
-        display: none;
-    }
+.teaching h2 {
+    font-size: clamp(1.25rem, 3vw, 1.7rem);
+    margin-bottom: 0.65rem;
+    overflow-wrap: anywhere;
+}
 
-    /* su schermi piccoli teniamo solo il testo */
+.teaching p {
+    text-align: left;
+    line-height: 1.7;
+}
+
+.course-entry {
+    border-top: 1px solid #d8e1e6;
+    padding: 2rem 0;
+}
+
+.course-year {
+    color: #485e6b;
+    font: 900 0.85rem "Source Sans Pro", sans-serif;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 0.6rem;
+}
+
+.course-back {
+    display: inline-block;
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+}
+
+.course-back .icon {
+    margin-right: 0.4rem;
+}
+
+.lecture-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.lecture-list li {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 0.5rem 1rem;
+    padding: 1.15rem 0;
+    border-bottom: 1px solid #d8e1e6;
+    line-height: 1.5;
+}
+
+.lecture-list .lecture-title {
+    font-size: 1rem;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.lecture-list small {
+    display: block;
+    margin-top: 0.35rem;
+    font: 0.85rem/1.5 system-ui, sans-serif;
+    color: #485e6b;
+}
+
+.lecture-list .button .icon {
+    margin-right: 0.45rem;
+}
+
+@media (max-width: 600px) {
+    .lecture-list li {
+        grid-template-columns: minmax(0, 1fr);
+        justify-items: start;
+    }
 }
 
 /* Spotlight (lightweight, theme-friendly) */
